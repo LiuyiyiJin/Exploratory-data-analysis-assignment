@@ -50,6 +50,8 @@ RUN_AUTOVIML = True
 
 The default executed workflow uses transparent scikit-learn pipelines so that the notebooks remain reproducible in standard Colab runtimes. AutoVIML output should still be checked on the held-out test data, especially for the time-series notebook.
 
+Note: AutoVIML 0.2.2 currently depends on older NumPy constraints. In the Python 3.13 development environment, its legacy NumPy build could not be installed, so the executed notebooks retain the reproducible scikit-learn comparison as the default and keep AutoVIML as a documented Colab extension.
+
 ## Walkthrough videos
 
 The assignment requires detailed YouTube walkthroughs showing the code snippets and the user journey. Replace the placeholders below with the final unlisted/public YouTube URLs after recording:

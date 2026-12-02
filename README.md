@@ -9,6 +9,14 @@ This repository contains Part 1 of the exploratory data analysis assignment.
 | 1A | Titanic tabular dataset | EDA, cleaning, imputation, clustering, anomaly detection, feature processing, feature selection, classification and AutoVIML extension | [`part1/titanic_eda_modeling.ipynb`](part1/titanic_eda_modeling.ipynb) |
 | 1B | Daily Minimum Temperatures in Melbourne | Time-series EDA, calendar repair, imputation, anomaly detection, clustering, lag/rolling features, chronological validation, regression and AutoVIML extension | [`part1/daily_temperature_timeseries.ipynb`](part1/daily_temperature_timeseries.ipynb) |
 
+## Part 2 deliverable
+
+| Assignment | Approach | Notebook |
+|---|---|---|
+| 2 | Agentic EDA on Titanic using observe → plan → act → validate orchestration | [`part2/agentic_eda_titanic.ipynb`](part2/agentic_eda_titanic.ipynb) |
+
+Part 2 uses a reproducible local EDA agent that selects profiling, target-comparison, visualization, clustering and anomaly tools from the observed schema. It records its execution trace and independently validates candidate insights. An optional PandasAI/LLM handoff is documented, but the executed notebook does not require an API key.
+
 ## What is covered
 
 Both executed notebooks include:
@@ -58,6 +66,7 @@ The assignment requires detailed YouTube walkthroughs showing the code snippets 
 
 - Part 1A — Titanic code and user journey: **TODO — add YouTube URL**
 - Part 1B — time-series code and user journey: **TODO — add YouTube URL**
+- Part 2 — Agentic EDA code and user journey: **TODO — add YouTube URL**
 
 The videos should demonstrate opening the notebook, loading data, running EDA, reviewing cleaning decisions, running clustering/anomaly detection, comparing models, and interpreting the final results.
 
@@ -67,6 +76,9 @@ The videos should demonstrate opening the notebook, loading data, running EDA, r
 part1/
 ├── titanic_eda_modeling.ipynb
 ├── daily_temperature_timeseries.ipynb
+└── figures/
+part2/
+├── agentic_eda_titanic.ipynb
 └── figures/
 requirements.txt
 README.md

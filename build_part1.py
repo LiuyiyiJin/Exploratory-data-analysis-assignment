@@ -1,7 +1,7 @@
 from pathlib import Path
 import nbformat as nbf
 
-ROOT = Path(r'E:/Codex/Exploratory-data-analysis-assignment')
+ROOT = Path(__file__).resolve().parent
 (ROOT / 'part1' / 'figures').mkdir(parents=True, exist_ok=True)
 
 def make_nb(title, intro, cells):

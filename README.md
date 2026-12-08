@@ -66,7 +66,7 @@ The assignment requires detailed YouTube walkthroughs showing the code snippets 
 
 - Part 1A — Titanic code and user journey: [Watch on YouTube](https://youtu.be/HLcXaYX1khI)
 - Part 1B — time-series code and user journey: [Watch on YouTube](https://youtu.be/1iV29-Aij3s)
-- Part 2 — Agentic EDA code and user journey: **TODO — add YouTube URL**
+- Part 2 — Agentic EDA code and user journey: [Watch on YouTube](https://youtu.be/MPx46zaNA-0)
 
 The videos should demonstrate opening the notebook, loading data, running EDA, reviewing cleaning decisions, running clustering/anomaly detection, comparing models, and interpreting the final results.
 
